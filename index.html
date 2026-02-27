@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Dual Mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <input type="text" id="result" value="0" disabled>
+        </div>
+        
+        <div class="controls">
+            <button onclick="toggleMode()" id="modeBtn">Mudar para Científica</button>
+            <button onclick="clearDisplay()" class="btn-clear">AC</button>
+        </div>
+
+        <div id="buttons-container">
+            <div id="sci-section" class="sci-buttons">
+                <button onclick="sciCalc('sin')">sin</button>
+                <button onclick="sciCalc('cos')">cos</button>
+                <button onclick="sciCalc('tan')">tan</button>
+                <button onclick="sciCalc('pi')">π</button>
+                <button onclick="sciCalc('fact')">n!</button>
+                <button onclick="appendOp('**')">^</button>
+                <button onclick="sciCalc('sqrt')">√</button>
+            </div>
+
+            <div class="basic-grid">
+                <button onclick="appendNumber('7')">7</button>
+                <button onclick="appendNumber('8')">8</button>
+                <button onclick="appendNumber('9')">9</button>
+                <button onclick="appendOp('/')">/</button>
+
+                <button onclick="appendNumber('4')">4</button>
+                <button onclick="appendNumber('5')">5</button>
+                <button onclick="appendNumber('6')">6</button>
+                <button onclick="appendOp('*')">*</button>
+
+                <button onclick="appendNumber('1')">1</button>
+                <button onclick="appendNumber('2')">2</button>
+                <button onclick="appendNumber('3')">3</button>
+                <button onclick="appendOp('-')">-</button>
+
+                <button onclick="appendNumber('0')">0</button>
+                <button onclick="appendOp('.')">,</button>
+                <button onclick="calculate('%')">%</button>
+                <button onclick="appendOp('+')">+</button>
+            </div>
+            <button onclick="calculate('=')" class="btn-equal">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
